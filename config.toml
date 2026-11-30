@@ -1,0 +1,15 @@
+base_url = "https://johnright.github.io"
+title = "John Right"
+description = "Notes on Rust, Windows and editors"
+compile_sass = true
+generate_feeds = true
+feed_filenames = ["atom.xml"]
+
+
+[markdown]
+
+[markdown.highlighting]
+theme = "tokyo-night"
+
+[extra]
+github = "https://github.com/johnright"

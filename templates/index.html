@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+{% set posts = get_section(path="posts/_index.md") %}
+<p class="intro">I write Angular for a living and Rust for fun. Mostly notes on
+<a href="{{ config.extra.github }}/nvright">nvright</a>, the Neovim GUI I made for Windows and WSL.</p>
+<ul class="posts">
+{% for p in posts.pages %}
+  <li>
+    <time>{{ p.date | date(format="%b %e, %Y") }}{% if p.draft %} · draft{% endif %}</time>
+    <a href="{{ p.permalink }}">{{ p.title }}</a>
+    <p>{{ p.description }}</p>
+  </li>
+{% endfor %}
+</ul>
+{% endblock %}
