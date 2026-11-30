@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title>John Right</title>
+    <subtitle>Things I build after work</subtitle>
+    <link rel="self" type="application/atom+xml" href="https://johnright.github.io/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://johnright.github.io"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2026-11-30T00:00:00+00:00</updated>
+    <id>https://johnright.github.io/atom.xml</id>
+    <entry xml:lang="en">
+        <title>I made the Neovim GUI I wanted on my work laptop</title>
+        <published>2026-11-30T00:00:00+00:00</published>
+        <updated>2026-11-30T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://johnright.github.io/posts/nvright-latency/"/>
+        <id>https://johnright.github.io/posts/nvright-latency/</id>
+        
+        <summary type="html">&lt;p&gt;On my personal laptop I run Arch (btw), Neovim in Ghostty, and life is good.
+My work laptop runs Windows. I didn&#39;t choose that, Teams did. If it weren&#39;t
+for Teams I&#39;d run Arch at work too, but here we are. So at work Neovim lives in
+WSL, inside a terminal.&lt;/p&gt;</summary>
+        
+    </entry>
+</feed>

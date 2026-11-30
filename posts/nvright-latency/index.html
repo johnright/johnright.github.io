@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>I made the Neovim GUI I wanted on my work laptop · John Right</title>
+  <meta name="description" content="Windows, WSL, Teams, Angular, and a Neovim front end that just flies.">
+  <link rel="stylesheet" href="https://johnright.github.io/style.css">
+  <link rel="alternate" type="application/atom+xml" href="https://johnright.github.io/atom.xml">
+</head>
+<body>
+  <header class="top">
+    <a class="name" href="https://johnright.github.io">john right<span class="caret"></span></a>
+    <nav>
+      <a href="https://github.com/johnright/nvright">nvright</a>
+      <a href="https://github.com/johnright">github</a>
+      <a href="https://johnright.github.io/atom.xml">feed</a>
+    </nav>
+  </header>
+  <main>
+<article>
+  <time>November 30, 2026 · 3 min</time>
+  <h1>I made the Neovim GUI I wanted on my work laptop</h1>
+  <p>On my personal laptop I run Arch (btw), Neovim in Ghostty, and life is good.
+My work laptop runs Windows. I didn't choose that, Teams did. If it weren't
+for Teams I'd run Arch at work too, but here we are. So at work Neovim lives in
+WSL, inside a terminal.</p>
+<span id="continue-reading"></span>
+<p>I use heavy LSPs at work. In the terminal it felt responsive enough, at first.
+Then I opened Zed. The typing, the scrolling, the text, the characters so sharp
+and nice. And back in the terminal, with the LSPs, there were stutters. That
+was the thing ruining my life.</p>
+<p>"So use Zed", I hear you say. I'd love to. But my day job is Angular, which
+means folders full of <code>*.component.ts</code>, <code>*.component.html</code>,
+<code>*.component.scss</code>, <code>*.component.spec.ts</code>, and I fly through them with
+oil.nvim.</p>
+<p>One day I was building a form for tracking lab samples. I was late, in full
+rush mode, and the stutters I wouldn't even notice on a normal day were driving
+me nuts. So I opened VS Code. Not Zed, because of the files thing, and VS Code
+was my first editor after Atom, so it's where I run when I panic.</p>
+<p>So I started writing my own. The first version was called
+right_editor. It's a pun on my name. Very creative, I know. Long live
+self-reference. It wasn't meant for anyone else. I got a window to show up,
+shoved nvim inside, and not even the keys worked.</p>
+<p>The boring stuff goes to an AI. Hey, it's 2026, come on. Life's too short to
+type a 76-row table of box-drawing characters by hand, and I'd rather spend
+those minutes figuring out why a frame showed up late.</p>
+<p>Now it's called <a rel="external" href="https://github.com/johnright/nvright">nvright</a>. It's still
+very rough, but the smoothness while I type is satisfying. OK, maybe my nvim
+config has issues, maybe I set up other GUIs wrong, but here it flies.</p>
+<p><img src="/nvright-demo.gif" alt="nvright demo" /></p>
+<p>The text is drawn by Windows itself, with ClearType, so it looks like it
+belongs on the desktop.</p>
+<p>Then I got carried away. Smooth cursor and scrolling, floats that fade in, a
+scrollbar that shows your search hits and diagnostics. Images right inside
+Neovim, through snacks.nvim. A markdown preview next to the buffer, and if you
+paste a screenshot into a markdown file it gets saved next to it with the link
+already written. Box-drawing characters that actually connect, even with extra
+line spacing. Recent files in the taskbar. All of that in about 70 MB of RAM,
+which is less than Teams uses to tell me someone reacted with a thumbs up.</p>
+<p>And a background image, if you want one. Mine is a photo of my daughter. It
+calms me down, and even on the worst Angular days I know I'm doing it for her.</p>
+<h2 id="trying-it">Trying it</h2>
+<p>It's basically an alpha and I'm the only one writing it, so expect rough edges.
+But I use it all day at work.</p>
+<p>It's free, MIT licensed and Windows only. I built it around Neovim running
+inside WSL, that's the setup I use and the one that gets all the attention. A
+native Windows Neovim works too, with <code>--no-wsl</code>. With
+<a rel="external" href="https://scoop.sh">Scoop</a>:</p>
+<pre class="giallo" style="color: #A9B1D6; background-color: #1A1B26;" ><code data-lang="plain"><span class="giallo-l"><span>scoop bucket add nvright https://github.com/johnright/nvright</span></span>
+<span class="giallo-l"><span>scoop install nvright</span></span></code></pre>
+<p>If something breaks, open an <a rel="external" href="https://github.com/johnright/nvright/issues">issue</a>.
+There's a good chance I already noticed and I'm swearing at it too.</p>
+
+</article>
+</main>
+  <footer>Things I build after work</footer>
+  <script data-goatcounter="https://johnright.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
