@@ -57,6 +57,8 @@ calms me down, and even on the worst Angular days I know I'm doing it for her.
 
 ## Trying it
 
+*Update, December 2026: it runs on Linux too now, [here's how that happened](@/posts/nvright-linux.md).*
+
 It's basically an alpha and I'm the only one writing it, so expect rough edges.
 But I use it all day at work.
 
